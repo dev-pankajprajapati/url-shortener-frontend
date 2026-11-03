@@ -4,7 +4,7 @@ A modern and responsive React frontend for **Shortify**, a full-stack URL shorte
 
 ## 🌐 Live Demo
 
-Frontend: https://your-app.netlify.app
+Frontend: https://shortifyfree.netlify.app/
 
 Backend API: https://your-api.onrender.com
 
